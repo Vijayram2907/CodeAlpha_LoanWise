@@ -1,5 +1,5 @@
 streamlit
-scikit-learn
-joblib
-pandas
-numpy
+scikit-learn==<paste the version from Colab>
+numpy==<paste>
+pandas==<paste>
+joblib==<paste>
