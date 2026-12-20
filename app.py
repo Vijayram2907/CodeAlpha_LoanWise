@@ -22,7 +22,7 @@ h2, h3 { color: #0B1F4B !important; font-weight: 700 !important; }
 </style>
 """, unsafe_allow_html=True)
 
-model = joblib.load("loanwise_model.joblib")
+model = joblib.load("loanwise_lr.joblib")
 FEATS = ["LIMIT_BAL", "AGE", "EDUCATION", "MARRIAGE", "PAY_1",
          "delay_months", "avg_bill", "avg_pay", "utilization", "pay_ratio"]
 
